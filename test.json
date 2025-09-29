@@ -1,0 +1,8 @@
+{
+    "VERSION": "9.0",
+    "LoadType": "36",
+    "PASSWORD": "0C$o$M2",
+    "WSDL_URL": "https://infotrack.naqelexpress.com/NaqelAPIServices/NaqelAPI/9.0/XMLShippingService.asmx?wsdl",
+    "CLIENT_ID": "9032272",
+    "returnLoadType": "66"
+}
